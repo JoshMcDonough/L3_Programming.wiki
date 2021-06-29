@@ -21,5 +21,7 @@ The user will use the arrow keys up, left and right. The up key will make their 
 The goal is to get their score to be as high as possible by jumping further up to maximise their score.
 
 
-Levels = 
+**Levels =** 
+
+The levels will just make the game faster and harder to jump higher making it difficult to score more.
 
