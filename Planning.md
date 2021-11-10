@@ -3,7 +3,7 @@
 
 ##  JS Files = 
 
-## Player(x, y, w, h, c, xspeed, yspeed)
+Player(x, y, w, h, c, xspeed, yspeed)
 playerDraw() //playerDraw Function draws player
 playerMove() //Player movement Function through the press of space bar
 pipeHit(item),
@@ -11,7 +11,7 @@ hasPipeHit(pipe),
 hasCollided() //Collision function
 
 
-## Pipe(x,y,w,h,c,xspeed)
+Pipe(x,y,w,h,c,xspeed)
 pipeDraw() //Function that draws the pipes on the canvas,
 pipeMove(){ //Makes the pipes move from the right side of the screen to the left 
 
