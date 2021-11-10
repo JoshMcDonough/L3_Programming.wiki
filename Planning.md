@@ -1,6 +1,9 @@
-JS Files = 
+# Planinng
 
-Player(x, y, w, h, c, xspeed, yspeed)
+
+##  JS Files = 
+
+## Player(x, y, w, h, c, xspeed, yspeed)
 playerDraw() //playerDraw Function draws player
 playerMove() //Player movement Function through the press of space bar
 pipeHit(item),
@@ -8,11 +11,11 @@ hasPipeHit(pipe),
 hasCollided() //Collision function
 
 
-Pipe(x,y,w,h,c,xspeed)
+## Pipe(x,y,w,h,c,xspeed)
 pipeDraw() //Function that draws the pipes on the canvas,
 pipeMove(){ //Makes the pipes move from the right side of the screen to the left 
 
-Variables = 
+## Variables = 
 
 var xPos, 
 var pxPos, 
@@ -36,13 +39,13 @@ var pipePairCount,
 var Gap. 
 var bg
 
-CONSTANTS = 
+## CONSTANTS = 
 
 const PLAYER_WIDTH, 
 const PLAYER_HEIGHT, 
 const SPACE_KEY
 
-Array = 
+## Array = 
 
 
 
