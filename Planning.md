@@ -49,7 +49,7 @@ const SPACE_KEY
 
 
 
-Functions = 
+## Functions = 
 
 function mainLoop() // runs 60times per second basic runs game 
 
