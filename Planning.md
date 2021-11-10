@@ -1,4 +1,5 @@
 JS Files = 
+
 Player(x, y, w, h, c, xspeed, yspeed)
 playerDraw() //playerDraw Function draws player
 playerMove() //Player movement Function through the press of space bar
@@ -12,6 +13,7 @@ pipeDraw() //Function that draws the pipes on the canvas,
 pipeMove(){ //Makes the pipes move from the right side of the screen to the left 
 
 Variables = 
+
 var xPos, 
 var pxPos, 
 var pyPos, 
@@ -35,6 +37,7 @@ var Gap.
 var bg
 
 CONSTANTS = 
+
 const PLAYER_WIDTH, 
 const PLAYER_HEIGHT, 
 const SPACE_KEY
@@ -44,6 +47,7 @@ Array =
 
 
 Functions = 
+
 function mainLoop() // runs 60times per second basic runs game 
 
 function up() { //Function for the top pipe 
