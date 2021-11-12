@@ -47,7 +47,7 @@ const SPACE_KEY
 
 ## Array = 
 
-
+pipes.forEach(function(pipe, i)
 
 ## Functions = 
 
